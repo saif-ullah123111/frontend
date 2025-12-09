@@ -1,0 +1,38 @@
+.wishlist-btn {
+  position: absolute;
+  top: 1rem;
+  right: 3.5rem;
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  border: none;
+  background: rgba(255, 255, 255, 0.95);
+  color: var(--text-secondary);
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: var(--transition);
+  box-shadow: var(--shadow-md);
+  z-index: 10;
+  backdrop-filter: blur(10px);
+}
+
+.wishlist-btn:hover {
+  background: var(--bg-primary);
+  transform: scale(1.1);
+  box-shadow: var(--shadow-lg);
+}
+
+.wishlist-btn.active {
+  color: var(--danger-color);
+  background: rgba(239, 68, 68, 0.1);
+}
+
+.wishlist-btn.active:hover {
+  background: rgba(239, 68, 68, 0.2);
+}
+
+
+
+
